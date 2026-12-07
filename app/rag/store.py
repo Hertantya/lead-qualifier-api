@@ -11,8 +11,6 @@ from pgvector.psycopg import register_vector
 from app import config
 from app.rag.chunking import Chunk
 
-EMBEDDING_DIM = 1536  # text-embedding-3-small
-
 
 def get_connection() -> psycopg.Connection:
     conn = psycopg.connect(config.DATABASE_URL, autocommit=True)
@@ -24,7 +22,7 @@ def get_connection() -> psycopg.Connection:
 
 
 def init_schema(conn: psycopg.Connection) -> None:
-    # EMBEDDING_DIM is a hardcoded internal constant, not user input, so
+    # EMBEDDING_DIM is operator config parsed with int(), not user input, so
     # interpolating it into the DDL is safe despite the f-string losing its
     # LiteralString type.
     query = cast(
@@ -35,7 +33,7 @@ def init_schema(conn: psycopg.Connection) -> None:
             source TEXT NOT NULL,
             chunk_index INT NOT NULL,
             text TEXT NOT NULL,
-            embedding VECTOR({EMBEDDING_DIM}) NOT NULL
+            embedding VECTOR({config.EMBEDDING_DIM}) NOT NULL
         )
         """,
     )

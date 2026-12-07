@@ -1,0 +1,453 @@
+{
+  "communities": {
+    "0": [
+      "claude",
+      "claude_duplicated_tool_loops",
+      "claude_embedding_dim_constraint",
+      "claude_graphify_workflow",
+      "claude_lazy_openai_client",
+      "claude_llm_get_client",
+      "claude_no_agent_frameworks",
+      "claude_repository_guidance",
+      "claude_router_level_mocking",
+      "claude_test_mocking_strategy",
+      "claude_three_llm_patterns",
+      "claude_tool_loop_duplication",
+      "code_documentation",
+      "code_documentation_agent_loop",
+      "code_documentation_bilingual_doc",
+      "code_documentation_citation_tagging",
+      "code_documentation_config_env_only",
+      "code_documentation_grounded_prompt",
+      "code_documentation_ingest_pipeline",
+      "code_documentation_mocked_tools",
+      "code_documentation_paragraph_chunking_overlap",
+      "code_documentation_pgvector_cosine_search",
+      "code_documentation_pydantic_contracts",
+      "code_documentation_qualify_lead_flow",
+      "code_documentation_rag_pipeline",
+      "code_documentation_request_flow",
+      "code_documentation_structured_output",
+      "code_documentation_tool_calling_loop",
+      "project_study_guide",
+      "project_study_guide_fundamentals_first",
+      "project_study_guide_known_gaps",
+      "project_study_guide_mock_swappability",
+      "project_study_guide_pgvector_retrieval",
+      "project_study_guide_prompt_engineering_reliability",
+      "project_study_guide_reliability_prompting",
+      "project_study_guide_secrets_hygiene",
+      "project_study_guide_study_guide",
+      "readme",
+      "readme_cloud_deployment",
+      "readme_deployment_railway_fly",
+      "readme_design_notes",
+      "readme_docker_compose",
+      "readme_endpoint_catalog",
+      "readme_hand_built_rag",
+      "readme_lead_qualifier_api",
+      "readme_ollama_quick_start",
+      "readme_secrets_from_env",
+      "readme_secrets_hygiene",
+      "readme_structured_outputs",
+      "readme_tool_use_loop"
+    ],
+    "1": [
+      "app_agent_loop",
+      "app_agent_loop_agentfinalanswer",
+      "app_agent_loop_py_basemodel",
+      "app_agent_loop_rationale_1",
+      "app_agent_loop_rationale_29",
+      "app_agent_loop_research_lead",
+      "app_agent_loop_search_company_info",
+      "app_main",
+      "app_main_health",
+      "app_main_rationale_1",
+      "app_models",
+      "app_models_askrequest",
+      "app_models_askresponse",
+      "app_models_citation",
+      "app_models_py_basemodel",
+      "app_models_rationale_1",
+      "app_models_researchleadrequest",
+      "app_models_researchleadresponse",
+      "app_routers_agent",
+      "app_routers_agent_py_post",
+      "app_routers_agent_research_lead_endpoint",
+      "app_routers_ask",
+      "app_routers_ask_ask_endpoint",
+      "app_routers_ask_py_post",
+      "app_routers_init",
+      "fastapi",
+      "get",
+      "json",
+      "openai_types_chat",
+      "pydantic",
+      "tests_test_agent",
+      "tests_test_agent_test_research_lead_endpoint",
+      "tests_test_agent_test_research_lead_endpoint_fake_research_lead",
+      "tests_test_agent_test_research_lead_rejects_empty_company_name",
+      "tests_test_ask",
+      "tests_test_ask_test_ask_endpoint",
+      "tests_test_ask_test_ask_endpoint_fake_ask",
+      "tests_test_ask_test_ask_rejects_empty_question"
+    ],
+    "2": [
+      "app_config",
+      "app_config_rationale_1",
+      "app_init",
+      "app_llm",
+      "app_llm_get_client",
+      "app_llm_lookup_company_firmographics",
+      "app_llm_rationale_1",
+      "app_llm_rationale_18",
+      "app_llm_rationale_54",
+      "app_rag_embeddings",
+      "app_rag_embeddings_embed_texts",
+      "app_rag_embeddings_rationale_1",
+      "app_rag_init",
+      "app_rag_qa",
+      "app_rag_qa_ask",
+      "app_rag_qa_rationale_1",
+      "app_rag_store",
+      "app_rag_store_get_connection",
+      "app_rag_store_init_schema",
+      "app_rag_store_insert_chunks",
+      "app_rag_store_rationale_1",
+      "app_rag_store_rationale_53",
+      "app_rag_store_search",
+      "chunk",
+      "connection",
+      "dotenv",
+      "openai",
+      "os",
+      "pathlib",
+      "pgvector_psycopg",
+      "psycopg",
+      "readme_knowledge_base_refresh",
+      "scripts_ingest_docs",
+      "scripts_ingest_docs_main",
+      "scripts_ingest_docs_rationale_1",
+      "typing"
+    ],
+    "3": [
+      "app_llm_qualify_lead",
+      "app_llm_qualify_lead_with_tools",
+      "app_llm_rationale_35",
+      "app_llm_rationale_87",
+      "app_models_qualifyrequest",
+      "app_models_qualifyresponse",
+      "app_models_toolqualifyresponse",
+      "app_routers_qualify",
+      "app_routers_qualify_py_post",
+      "app_routers_qualify_qualify_lead_endpoint",
+      "app_routers_qualify_qualify_lead_with_tools_endpoint",
+      "fastapi_testclient",
+      "tests_test_qualify",
+      "tests_test_qualify_test_health",
+      "tests_test_qualify_test_qualify_lead",
+      "tests_test_qualify_test_qualify_lead_fake_qualify_lead",
+      "tests_test_qualify_test_qualify_lead_rejects_empty_description",
+      "tests_test_qualify_test_qualify_lead_with_tools",
+      "tests_test_qualify_test_qualify_lead_with_tools_fake_qualify_with_tools"
+    ],
+    "4": [
+      "docker_compose",
+      "docker_compose_db_environment",
+      "docker_compose_db_healthcheck",
+      "docker_compose_db_image",
+      "docker_compose_db_ports",
+      "docker_compose_db_volumes",
+      "docker_compose_environment_postgres_db",
+      "docker_compose_environment_postgres_password",
+      "docker_compose_environment_postgres_user",
+      "docker_compose_healthcheck_interval",
+      "docker_compose_healthcheck_retries",
+      "docker_compose_healthcheck_test",
+      "docker_compose_healthcheck_timeout",
+      "docker_compose_services",
+      "docker_compose_services_db",
+      "docker_compose_volumes",
+      "docker_compose_volumes_pgdata"
+    ],
+    "5": [
+      "github_workflows_ci",
+      "github_workflows_ci_env_openai_api_key",
+      "github_workflows_ci_jobs",
+      "github_workflows_ci_jobs_test",
+      "github_workflows_ci_name",
+      "github_workflows_ci_on",
+      "github_workflows_ci_on_pull_request",
+      "github_workflows_ci_on_push",
+      "github_workflows_ci_steps_env",
+      "github_workflows_ci_steps_name",
+      "github_workflows_ci_steps_run",
+      "github_workflows_ci_steps_uses",
+      "github_workflows_ci_steps_with",
+      "github_workflows_ci_test_runs_on",
+      "github_workflows_ci_test_steps",
+      "github_workflows_ci_with_python_version"
+    ],
+    "6": [
+      "docker_compose_app_build",
+      "docker_compose_app_depends_on",
+      "docker_compose_app_environment",
+      "docker_compose_app_ports",
+      "docker_compose_app_volumes",
+      "docker_compose_db_condition",
+      "docker_compose_depends_on_db",
+      "docker_compose_environment_database_url",
+      "docker_compose_environment_embedding_dim",
+      "docker_compose_environment_openai_api_key",
+      "docker_compose_environment_openai_base_url",
+      "docker_compose_environment_openai_embedding_model",
+      "docker_compose_environment_openai_model",
+      "docker_compose_services_app"
+    ],
+    "7": [
+      "app_rag_chunking",
+      "app_rag_chunking_chunk",
+      "app_rag_chunking_chunk_text",
+      "app_rag_chunking_rationale_1",
+      "app_rag_chunking_rationale_13",
+      "code_documentation_chunking_overlap",
+      "dataclasses",
+      "tests_test_chunking",
+      "tests_test_chunking_test_chunk_text_keeps_short_input_as_one_chunk",
+      "tests_test_chunking_test_chunk_text_splits_long_input_into_multiple_chunks"
+    ],
+    "8": [
+      "docs_product_overview_enterprise",
+      "docs_product_overview_enterprise_support",
+      "docs_product_overview_growth",
+      "docs_product_overview_sales_automation",
+      "docs_product_overview_standard_support",
+      "docs_product_overview_starter",
+      "docs_refund_policy_master_service_agreement",
+      "docs_refund_policy_prorated_refund",
+      "docs_refund_policy_refund_policy",
+      "docs_refund_policy_refund_request"
+    ],
+    "9": [
+      "requirements_dependencies",
+      "requirements_fastapi",
+      "requirements_httpx",
+      "requirements_openai",
+      "requirements_pgvector",
+      "requirements_psycopg",
+      "requirements_pydantic",
+      "requirements_pytest",
+      "requirements_python_dotenv",
+      "requirements_uvicorn"
+    ],
+    "10": [
+      "docs_company_profile",
+      "docs_company_profile_ad_infrastructure",
+      "docs_company_profile_ad_platforms",
+      "docs_company_profile_rasewa",
+      "docs_company_profile_target_market"
+    ],
+    "11": [
+      "docs_fun_fact_fun_facts",
+      "docs_fun_fact_honey_never_spoils",
+      "docs_fun_fact_lightning_heat",
+      "docs_fun_fact_octopus_hearts",
+      "docs_fun_fact_robot_etymology"
+    ],
+    "12": [
+      "docs_fun_fact_karel_čapek",
+      "docs_fun_fact_r_u_r",
+      "docs_fun_fact_robot"
+    ],
+    "13": [
+      "docs_something",
+      "docs_something_something"
+    ],
+    "14": [
+      "app_agent_init"
+    ],
+    "15": [
+      "docs_fun_fact_honey"
+    ],
+    "16": [
+      "docs_fun_fact_lightning"
+    ],
+    "17": [
+      "docs_fun_fact_octopuses"
+    ],
+    "18": [
+      "docs_something_noise_complaint"
+    ],
+    "19": [
+      "scripts_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07265306122448979,
+    "1": 0.09957325746799431,
+    "2": 0.09523809523809523,
+    "3": 0.21052631578947367,
+    "4": 0.11764705882352941,
+    "5": 0.125,
+    "6": 0.14285714285714285,
+    "7": 0.28888888888888886,
+    "8": 0.2,
+    "9": 0.2,
+    "10": 0.4,
+    "11": 0.4,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0
+  },
+  "gods": [
+    {
+      "id": "app_llm_get_client",
+      "label": "get_client()",
+      "degree": 12
+    },
+    {
+      "id": "code_documentation",
+      "label": "Lead Qualifier API Code Documentation",
+      "degree": 12
+    },
+    {
+      "id": "app_models_qualifyresponse",
+      "label": "QualifyResponse",
+      "degree": 11
+    },
+    {
+      "id": "code_documentation_rag_pipeline",
+      "label": "Retrieve-Augment-Generate Pipeline for /ask",
+      "degree": 11
+    },
+    {
+      "id": "app_llm_qualify_lead_with_tools",
+      "label": "qualify_lead_with_tools()",
+      "degree": 10
+    },
+    {
+      "id": "app_models_askresponse",
+      "label": "AskResponse",
+      "degree": 9
+    },
+    {
+      "id": "app_models_researchleadresponse",
+      "label": "ResearchLeadResponse",
+      "degree": 9
+    },
+    {
+      "id": "app_models_toolqualifyresponse",
+      "label": "ToolQualifyResponse",
+      "degree": 9
+    },
+    {
+      "id": "app_rag_qa_ask",
+      "label": "ask()",
+      "degree": 9
+    },
+    {
+      "id": "project_study_guide",
+      "label": "Project Study Guide",
+      "degree": 9
+    }
+  ],
+  "surprises": [
+    {
+      "source": "pgvector Cosine Retrieval",
+      "target": "search()",
+      "source_files": [
+        "PROJECT_STUDY_GUIDE.md",
+        "app/rag/store.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code ↔ doc); connects across different repos/directories; bridges separate communities; peripheral node `pgvector Cosine Retrieval` unexpectedly reaches hub `search()`"
+    },
+    {
+      "source": "Lazy OpenAI Client via app.llm.get_client()",
+      "target": "get_client()",
+      "source_files": [
+        "CLAUDE.md",
+        "app/llm.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (code ↔ doc); connects across different repos/directories; bridges separate communities; peripheral node `Lazy OpenAI Client via app.llm.get_client()` unexpectedly reaches hub `get_client()`"
+    },
+    {
+      "source": "Retrieve-Augment-Generate Pipeline for /ask",
+      "target": "ask()",
+      "source_files": [
+        "CODE_DOCUMENTATION.md",
+        "app/rag/qa.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (code ↔ doc); connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "/qualify-lead Structured Scoring",
+      "target": "qualify_lead()",
+      "source_files": [
+        "CODE_DOCUMENTATION.md",
+        "app/llm.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (code ↔ doc); connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Two Separate Copies of the Tool Loop",
+      "target": "research_lead()",
+      "source_files": [
+        "CLAUDE.md",
+        "app/agent/loop.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (code ↔ doc); connects across different repos/directories; bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Retrieve-Augment-Generate Pipeline for /ask` connect `API Endpoints and Agent Loop` to `Chunking and Vector Storage`, `Docker Compose Database`?",
+      "why": "High betweenness centrality (0.072) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 3 inferred relationships involving `QualifyResponse` (e.g. with `qualify_lead()` and `qualify_lead_with_tools()`) actually correct?",
+      "why": "`QualifyResponse` has 3 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Deployment on Railway or Fly.io`, `Railway and Fly.io Deployment`, `Docker Compose Stack (pgvector + API)` to the rest of the system?",
+      "why": "29 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `API Endpoints and Agent Loop` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07265306122448979 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `ask()` connect `Chunking and Vector Storage` to `API Endpoints and Agent Loop`, `Architecture and Design Docs`?",
+      "why": "High betweenness centrality (0.067) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `qualify_lead_with_tools()` (e.g. with `QualifyRequest` and `QualifyResponse`) actually correct?",
+      "why": "`qualify_lead_with_tools()` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Architecture and Design Docs` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09957325746799431 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

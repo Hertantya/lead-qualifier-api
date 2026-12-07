@@ -112,7 +112,7 @@ flowchart TD
     subgraph Ingest ["Offline: scripts/ingest_docs.py"]
         D1["docs/*.md"] --> CH["chunking.py\nsplit into ~800-char\nparagraph-aware chunks"]
         CH --> EMB1["embeddings.py\nOpenAI text-embedding-3-small"]
-        EMB1 --> ST["store.py\nINSERT INTO doc_chunks\n(text, embedding VECTOR(1536))"]
+        EMB1 --> ST["store.py\nINSERT INTO doc_chunks\n(text, embedding VECTOR(EMBEDDING_DIM))"]
     end
     subgraph Query ["Online: POST /ask"]
         Q["question"] --> EMB2["embed the question"]
@@ -189,6 +189,10 @@ lead-qualifier-api/
 | [tests/](tests) | `test_qualify.py`, `test_ask.py`, `test_agent.py` mock the *router-level* functions (e.g. `app.routers.qualify.qualify_lead`), so the suite never calls OpenAI or needs a real key. `test_chunking.py` unit-tests the pure chunking logic with no mocking at all. |
 
 ## 4. User Guide (How to Run)
+
+**Using Ollama?** Follow [Quick start with Ollama](README.md#quick-start-with-ollama-local-models-no-api-cost)
+in the README: it has the `.env` settings, run commands and troubleshooting.
+The options below assume OpenAI.
 
 ### Option A — local venv (no RAG, since `/ask` needs Postgres)
 

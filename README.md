@@ -33,6 +33,64 @@ app/
 └── routers/           # one file per endpoint group
 ```
 
+## Quick start with Ollama (local models, no API cost)
+
+Needs Docker Desktop and Ollama running.
+
+**One-time setup**
+
+```powershell
+ollama pull gpt-oss:latest
+ollama pull qwen3-embedding:0.6b
+copy .env.example .env     # skip if you already have a .env
+```
+
+Set these in `.env`:
+
+```
+OPENAI_API_KEY=ollama
+OPENAI_BASE_URL=http://localhost:11434/v1
+DOCKER_OPENAI_BASE_URL=http://host.docker.internal:11434/v1
+OPENAI_MODEL=gpt-oss:latest
+OPENAI_EMBEDDING_MODEL=qwen3-embedding:0.6b
+EMBEDDING_DIM=1024
+```
+
+**Run (Docker)**
+
+```powershell
+docker compose up -d
+docker compose exec app python -m scripts.ingest_docs   # first time, and after changing docs/
+```
+
+Open http://127.0.0.1:8000/docs. Stop with `docker compose down` (your data is kept).
+
+**Run (API on your PC, database in Docker)**
+
+```powershell
+.venv\Scripts\activate
+docker compose stop app      # frees port 8000
+docker compose up -d db
+python -m scripts.ingest_docs
+uvicorn app.main:app --reload
+```
+
+The terminal stays busy while the server runs. Stop it with Ctrl+C.
+
+**Troubleshooting**
+
+| Error | Fix |
+|---|---|
+| `Connection refused` / `APIConnectionError` | Check Ollama is running. In Docker, check `DOCKER_OPENAI_BASE_URL`, then `docker compose up -d`. |
+| `expected N dimensions, not M` | Set `EMBEDDING_DIM` to M, run `docker compose up -d`, drop the table (below), ingest again. |
+| Code change has no effect in Docker | `docker compose up -d --build` |
+
+Drop the table (it is rebuilt from `docs/` on the next ingest):
+
+```powershell
+docker compose exec db psql -U vault -d leadqualifier -c "DROP TABLE IF EXISTS doc_chunks;"
+```
+
 ## Running locally (without Docker)
 
 ```bash

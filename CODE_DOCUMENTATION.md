@@ -273,17 +273,17 @@ scripts/
 
 **ID Ringkasan:** Menangani semua komunikasi langsung dengan PostgreSQL/pgvector: membuat tabel, menyimpan chunk beserta embeddings-nya, dan mencari chunk-chunk yang paling mirip dengan sebuah embedding tertentu.
 
-#### `EMBEDDING_DIM = 1536` (constant)
-**EN:** The fixed size (number of dimensions) of each embedding vector, matching the `text-embedding-3-small` model. This must stay consistent with whatever embedding model is actually configured, since the database column is created with this exact size.
-**ID:** Ukuran tetap (jumlah dimensi) dari setiap vektor embedding, sesuai dengan model `text-embedding-3-small`. Nilai ini harus konsisten dengan model embedding yang sebenarnya dikonfigurasi, karena kolom database dibuat dengan ukuran persis ini.
+#### `config.EMBEDDING_DIM` (env var, default 1536)
+**EN:** The size (number of dimensions) of each embedding vector. It must match the configured embedding model (1536 for `text-embedding-3-small`, 1024 for `qwen3-embedding:0.6b`), since the database column is created with this size. After changing it, drop `doc_chunks` and re-ingest.
+**ID:** Ukuran (jumlah dimensi) dari setiap vektor embedding. Nilainya harus sesuai dengan model embedding yang dikonfigurasi (1536 untuk `text-embedding-3-small`, 1024 untuk `qwen3-embedding:0.6b`), karena kolom database dibuat dengan ukuran ini. Setelah mengubahnya, hapus tabel `doc_chunks` lalu ingest ulang.
 
 #### `get_connection() -> psycopg.Connection`
 **EN:** Opens a new connection to Postgres using `config.DATABASE_URL`. It also runs `CREATE EXTENSION IF NOT EXISTS vector` (safe to run repeatedly — it only does something the first time) to make sure the pgvector extension is enabled, then calls `register_vector(conn)` so this specific connection knows how to translate Python lists of numbers into Postgres's special `vector` type and back.
 **ID:** Membuka koneksi baru ke Postgres menggunakan `config.DATABASE_URL`. Fungsi ini juga menjalankan `CREATE EXTENSION IF NOT EXISTS vector` (aman dijalankan berulang kali — hanya benar-benar melakukan sesuatu di kali pertama) untuk memastikan ekstensi pgvector aktif, lalu memanggil `register_vector(conn)` agar koneksi ini tahu cara menerjemahkan daftar angka Python menjadi tipe khusus `vector` milik Postgres, dan sebaliknya.
 
 #### `init_schema(conn: psycopg.Connection) -> None`
-**EN:** Creates the `doc_chunks` table if it doesn't already exist, with columns for an auto-incrementing `id`, the `source` filename, the `chunk_index`, the raw `text`, and the `embedding` (stored as a `VECTOR(1536)` column, using pgvector's special type).
-**ID:** Membuat tabel `doc_chunks` jika belum ada, dengan kolom `id` yang bertambah otomatis, nama file `source`, `chunk_index`, teks mentah `text`, dan `embedding` (disimpan sebagai kolom `VECTOR(1536)`, menggunakan tipe khusus pgvector).
+**EN:** Creates the `doc_chunks` table if it doesn't already exist, with columns for an auto-incrementing `id`, the `source` filename, the `chunk_index`, the raw `text`, and the `embedding` (stored as a `VECTOR(EMBEDDING_DIM)` column, using pgvector's special type).
+**ID:** Membuat tabel `doc_chunks` jika belum ada, dengan kolom `id` yang bertambah otomatis, nama file `source`, `chunk_index`, teks mentah `text`, dan `embedding` (disimpan sebagai kolom `VECTOR(EMBEDDING_DIM)`, menggunakan tipe khusus pgvector).
 
 #### `insert_chunks(conn, chunks: list[Chunk], embeddings: list[list[float]]) -> None`
 **EN:** Loops through each chunk and its matching embedding, inserting one row per chunk into `doc_chunks`. Called once by the ingestion script for every document chunk found in `docs/`.

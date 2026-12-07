@@ -1,18 +1,1 @@
-{
-  "0": "API Endpoints and Agent Loop",
-  "1": "Architecture and Design Docs",
-  "2": "Chunking and Vector Storage",
-  "3": "LLM Configuration and RAG QA",
-  "4": "Lead Qualification Endpoints",
-  "5": "Docker Compose App Services",
-  "6": "CI Workflow",
-  "7": "Docker Compose Database",
-  "8": "Product and Refund Policies",
-  "9": "Python Dependencies",
-  "10": "Origin of the Word Robot",
-  "11": "Agent Package Init",
-  "12": "Fun Fact: Honey",
-  "13": "Fun Fact: Lightning",
-  "14": "Fun Fact: Octopuses",
-  "15": "Scripts Package Init"
-}
+{"0": "Project Documentation", "1": "API Models and Research Agent", "2": "RAG and LLM Client", "3": "Lead Qualification", "4": "Docker Compose Database", "5": "CI Workflow", "6": "Docker Compose App", "7": "Text Chunking", "8": "Product and Refund Policies", "9": "Python Dependencies", "10": "Rasewa Company Profile", "11": "Fun Facts", "12": "Origin of the Word Robot", "13": "something.md", "14": "agent/__init__.py", "15": "Honey: source claims sealed Egyptian tom", "16": "Lightning: about 30,000 K, approximately", "17": "Octopuses: three hearts, two stop beatin", "18": "Informal Complaint about Office Noise an", "19": "scripts/__init__.py"}
